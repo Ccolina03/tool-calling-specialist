@@ -3,7 +3,7 @@
 Post-train a small open-weight model to call tools correctly, prove it with a
 trustworthy evaluation, and serve it with measured latency and cost.
 
-**Status:** Phase 0 — setup.
+**Status:** Phase 0 — setup. Learning as I go :)
 
 ## Layout
 ```
