@@ -1,0 +1,21 @@
+[project]
+name = "toolcall-specialist"
+version = "0.1.0"
+description = "Evaluate, post-train, and serve a small tool-calling model"
+requires-python = ">=3.11"
+dependencies = [
+    "jsonschema>=4.21",
+    "openai>=1.40",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+# Installed on the GPU box only (CUDA):
+train = ["torch", "transformers", "datasets", "peft", "trl"]
+serve = ["vllm"]
+
+[tool.setuptools.packages.find]
+include = ["scorer*", "eval*", "train*", "reward*", "serve*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
